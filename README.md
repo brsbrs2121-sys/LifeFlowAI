@@ -1,41 +1,64 @@
 # LifeFlow AI
 
-LifeFlow AI, Windows için geliştirilen bir masaüstü takvim ve görev yönetimi uygulamasıdır.
+LifeFlow AI is a Windows desktop calendar and task management application focused on simple, reliable daily planning.
 
-## Kullanılan teknolojiler
+## Technology Stack
 
 - React
 - TypeScript
 - Vite
+- Electron
+- SQLite
 
-Electron, SQLite, Windows bildirimleri ve AI destekli planlama özellikleri ilerleyen aşamalarda eklenecektir.
+## Current Features
 
-## Geliştirme komutları
+- Create, edit, complete, and delete tasks
+- Assign dates, times, priorities, categories, and recurrence rules
+- View tasks in monthly calendar and task list screens
+- Filter tasks by completion status
+- Track basic completion statistics
+- Persist browser-mode data with local storage
+- Run as a Windows desktop application with Electron
+- Initialize a local SQLite task database through the Electron main process
 
-Bağımlılıkları yüklemek için:
+## Development
+
+Install dependencies:
 
 ```bash
 npm install
 ```
 
-Geliştirme sunucusunu başlatmak için:
+Start Vite and Electron together:
 
 ```bash
 npm run dev
 ```
 
-Kod kalitesi kontrolünü çalıştırmak için:
+Run the code quality checks:
 
 ```bash
 npm run lint
 ```
 
-Üretim derlemesi oluşturmak için:
+Create a production web build:
 
 ```bash
 npm run build
 ```
 
-## Proje durumu
+Preview the production build in Electron:
 
-Proje başlangıç aşamasındadır. Temel React ve TypeScript kurulumu tamamlanmıştır.
+```bash
+npm run electron:preview
+```
+
+Create the Windows NSIS installer:
+
+```bash
+npm run package:win
+```
+
+## Project Status
+
+The React interface, Electron shell, Windows packaging, and initial SQLite infrastructure are in place. SQLite CRUD integration, Windows notifications, and AI-assisted planning are under development.
